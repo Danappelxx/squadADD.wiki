@@ -1,0 +1,1 @@
+App design document for 'Squad' (which is a private repository).
