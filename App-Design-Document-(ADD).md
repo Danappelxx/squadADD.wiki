@@ -113,8 +113,8 @@ Screens: Describe each screen in your app and how you get from one to the other.
 - Add polish - 2 days
 
 #### Week 5
-- Add more polish - 5 days
+**Done**
 
 ### Totals
-** MVP - 9 days
-** Total - 25 days
+**MVP** - 9 days
+**Total** - 20 days
