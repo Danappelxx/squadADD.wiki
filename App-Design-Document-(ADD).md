@@ -117,4 +117,5 @@ Screens: Describe each screen in your app and how you get from one to the other.
 
 ### Totals
 **MVP** - 9 days
+
 **Total** - 20 days
