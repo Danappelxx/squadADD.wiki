@@ -2,16 +2,18 @@
 
 Squad is an app that lets friends coordinate their recurring hang out sessions easier.
 
-
 ## Audience
 
 Squad targets young adults (aging 16-25) of all genders. The target audience is mainly social people or those that have a lot of self-coordinated interests (not club organized). For an average user it would probably be used at least once a week, depending on how much they hang out with their friends.
 
 ## Experience
 
-The first time the user opens the app, a login screen will appear. He will 
-Start by describing, almost like you are telling a story, how a typical user will interact with your app. Why will they choose to open it, what will they do when it is open, what is the benefit or outcome of using it, and what should they feel when using it?
-Next list apps you think have a similar look and feel to what you want for your app. Refer back to them for inspiration on how to make interacting with your app consistent and rewarding.
+#### User Experience
+The first time the user opens the app, a login screen will appear. The user will either press the sign-up button and create and account, or press the Facebook button and login that way. The user will then be taken to a quick 'slideshow' tutorial, where the main features of the apps are shown. Hopefully the user will pay attention and swipe through them - and will then be taken to their dashboard. The dashboard will have be a (hopefully) fancy table view, with a well-decorated header. The header will contain a 'create group' button, which will take them to a simple screen where they can create a group and invite (Facebook) friends. But, rather than creating a group, say that they were already invited to another group and press on that one instead (in the group list on their dashboard). When they press it, they get taken to the group screen, where they can see a list of the people in the group, and a red or green box next to each user. At the top of the table view, there's a header which has the group name and a swipe-able box that they can swipe to switch their own light from red to green (and vice-versa). Say they change their light to green, because they want to hang out right now. The user then closes their app and does whatever - say opens up Instagram and starts scrolling. After a view minutes, they receive a push notification that states "*user name* in *group name* changed their light to green". This will start a chain reaction, and the user can then go back to the app and see that those that could hang out changed their light to green, while those that couldn't stayed red. Possibly, the light can reset after a set amount of time (say 24 hours) to grey, so then the user has a choice of saying yes OR no, rather than just yes.
+
+#### Inspiration
+I'm thinking that the friend invite (and add to group) screen will look something like snapchat's user list, with a checkmark next to each user. Other than that, I'm going to draw some inspiration from YikYak's table view design (since it looks nice, despite being a very basic design).
+
 
 ## Technical
 
