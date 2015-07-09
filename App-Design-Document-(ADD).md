@@ -98,15 +98,19 @@ Screens: Describe each screen in your app and how you get from one to the other.
 #### Week 2
 - Add ability to create groups - 1 day
 - Add ability to invite people to groups - 1 day
-- Add ability to invite people to existing group - 1 day
+- Add ability to invite people and remove people to and from existing groups - 1 day
+- Add ability to send push notification on light change - 1 day
 **Finish MVP**
-- Add Facebook login - 1 days
-- Start adding Facebook friend integration - 1 day
+- Add Facebook login - 1 day
 
 #### Week 3
-- Finish adding Facebook friend integration - 3 days
-- Add ability to 
+- Add Facebook friend integration - 4 days
+- Start adding ability to send mass-message (solving chicken and the egg problem) - 1 day
 
 #### Week 4
+- Finish ability to send mass-message (solving chicken and the egg problem) - 1 day
+- Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) 2 days
+- Add polish - 2 days
 
 #### Week 5
+- Add more polish - 5 days
