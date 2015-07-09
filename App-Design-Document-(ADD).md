@@ -9,6 +9,7 @@ Squad targets young adults (aging 16-25) of all genders. The target audience is 
 
 ## Experience
 
+The first time the user opens the app, a login screen will appear. He will 
 Start by describing, almost like you are telling a story, how a typical user will interact with your app. Why will they choose to open it, what will they do when it is open, what is the benefit or outcome of using it, and what should they feel when using it?
 Next list apps you think have a similar look and feel to what you want for your app. Refer back to them for inspiration on how to make interacting with your app consistent and rewarding.
 
