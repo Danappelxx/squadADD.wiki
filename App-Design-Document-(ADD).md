@@ -89,10 +89,23 @@ Screens: Describe each screen in your app and how you get from one to the other.
 ## MVP Milestones
 
 #### Week 1
+**Start MVP**
+- ~~Create Parse Models - 1 day~~
+- ~~Add group list - 1 day~~
+- ~~Add user list - 1 day~~
+- ~~Add ability to change light - 2 days~~
 
 #### Week 2
+- Add ability to create groups - 1 day
+- Add ability to invite people to groups - 1 day
+- Add ability to invite people to existing group - 1 day
+**Finish MVP**
+- Add Facebook login - 1 days
+- Start adding Facebook friend integration - 1 day
 
 #### Week 3
+- Finish adding Facebook friend integration - 3 days
+- Add ability to 
 
 #### Week 4
 
