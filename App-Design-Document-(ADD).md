@@ -26,6 +26,7 @@ Screens: Describe each screen in your app and how you get from one to the other.
 - Facebook login
 - Facebook friends
 - Facebook messenger api (to solve chicken & egg problem)
+   - It's api is fairly closed. Instead, maybe get phone number from user and use twilio perhaps? 
 - Parse
 - Several Cocoapods to make my life easier
    - ParseUI
