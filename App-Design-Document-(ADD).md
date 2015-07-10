@@ -87,7 +87,7 @@ Screens: Describe each screen in your app and how you get from one to the other.
 
 
 ## MVP Milestones
-
+*Strikethrough means completed*
 #### Week 1
 **Start MVP**
 - ~~Create Parse Models - 1 day~~
@@ -99,12 +99,13 @@ Screens: Describe each screen in your app and how you get from one to the other.
 - ~~Add ability to create groups - 1 day~~
 - Add ability to invite people to groups - 1 day
 - Add ability to invite people and remove people to and from existing groups - 1 day
-- Add ability to send push notification on light change - 1 day
+- Add ability to send push notification on light change - 2 day
+
 **Finish MVP**
-- Add Facebook login - 1 day
 
 #### Week 3
-- Add Facebook friend integration - 4 days
+- Add Facebook login - 1 day
+- Add Facebook friend integration - 3 days
 - Start adding ability to send mass-message (solving chicken and the egg problem) - 1 day
 
 #### Week 4
@@ -115,7 +116,21 @@ Screens: Describe each screen in your app and how you get from one to the other.
 #### Week 5
 **Done**
 
-### Totals
+### Raw Totals
 **MVP** - 9 days
 
 **Total** - 20 days
+
+### Inflated (read:realistic) Totals
+**MVP** - 11 days
+
+**Total** - 24
+
+##Extra Features (if have extra time)
+- More polish
+     - Pull to refresh animations (like Snapchat, yikyak)
+     - Opaque background image
+- Simple web landing page (squadapp.io isn't taken :+1:)
+- Create Facebook group chat from squad group
+- Or, instead of ^, use a third party chat component
+- Add admin features (remove users from group, delete group)
