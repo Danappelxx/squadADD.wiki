@@ -103,6 +103,7 @@ Screens: Describe each screen in your app and how you get from one to the other.
 - ~~Add ability to send push notification on light change - 2 days~~
 
 **Finish MVP**
+##### Reached!
 
 #### Week 3
 - Add Facebook login - 1 day
