@@ -100,7 +100,7 @@ Screens: Describe each screen in your app and how you get from one to the other.
 - ~~Add ability to create groups - 1 day~~
 - ~~Add ability to invite people to groups - 1 day~~
 - ~~Add ability to invite people and remove people to and from existing groups - 1 day~~
-- Add ability to send push notification on light change - 2 day
+- ~~Add ability to send push notification on light change - 2 days~~
 
 **Finish MVP**
 
