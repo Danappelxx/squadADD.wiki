@@ -105,13 +105,13 @@ Screens: Describe each screen in your app and how you get from one to the other.
 ~~**Finish MVP**~~ Done!
 
 #### Week 3
-- Add Facebook login - 1 day
-- Add Facebook friend integration - 3 days
-- Start adding ability to send mass-message (solving chicken and the egg problem) - 1 day
+~~- Add contact list integration - 2 days~~
+~~- Add ability to send invite text messages - 2 days~~
+~~- Add ability to login after invited - 1 day~~
 
 #### Week 4
-- Finish ability to send mass-message (solving chicken and the egg problem) - 1 day
-- Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) 2 days
+~~- Finish ability to send mass-message (solving chicken and the egg problem) - 1 day~~
+- Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) - 2 days
 - Add polish - 2 days
 
 #### Week 5
@@ -132,6 +132,4 @@ Screens: Describe each screen in your app and how you get from one to the other.
      - Pull to refresh animations (like Snapchat, yikyak)
      - Opaque background image
 - Simple web landing page (squadapp.io isn't taken :+1:)
-- Create Facebook group chat from squad group
-- Or, instead of ^, use a third party chat component
 - Add admin features (remove users from group, delete group)
