@@ -104,7 +104,7 @@ Screens: Describe each screen in your app and how you get from one to the other.
 #### Week 3
 ~~- Add contact list integration - 2 days~~
 ~~- Add ability to send invite text messages - 2 days~~
-~~- Add ability to login after invited - 1 day~~
+- Add ability to login after invited - 1 day
 
 #### Week 4
 ~~- Finish ability to send mass-message (solving chicken and the egg problem) - 1 day~~
