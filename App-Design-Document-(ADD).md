@@ -133,4 +133,4 @@ Screens: Describe each screen in your app and how you get from one to the other.
      - Pull to refresh animations (like Snapchat, yikyak)
      - Opaque background image
 - Simple web landing page (squadapp.io isn't taken :+1:)
-- Add admin features (remove users from group, delete group)
+- ~~Add admin features (remove users from group, delete group)~~
