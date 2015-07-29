@@ -56,20 +56,23 @@ Screens: Describe each screen in your app and how you get from one to the other.
 
 - Data Models (Parse)
     - User 
-        - (not modified, after MVP will be Facebook user)
+        - ~~(not modified, after MVP will be Facebook user)~~
+        - fullName
+        - lastGroupMentionedInSMS
     - Friend
         - user1 (pointer to user)
         - user2 (pointer to user)
         - 2 way relationship (not fromUser/toUser)
     - Group
         - groupName (string)
-    - Link
+    - Group User Relationship
         - fromUser (pointer to user)
         - toGroup (pointer to group)
         - isDown (bool)
 - Entities
     - Parse Subclass - Link (fromUser, toGroup, isDown)
     - Parse Subclass - Group (groupName)
+    - Parse Group User Relationship
 - Helpers
     - Parse Helper
     - Style Constants
@@ -104,11 +107,11 @@ Screens: Describe each screen in your app and how you get from one to the other.
 #### Week 3
 - ~~Add contact list integration - 2 days~~
 - ~~Add ability to send invite text messages - 2 days~~
-- Add ability to login after invited - 1 day
+- ~~Add ability to login after invited - 1 day~~
 
 #### Week 4
 - ~~Finish ability to send mass-message (solving chicken and the egg problem) - 1 day~~
-- Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) - 2 days
+- ~~Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) - 2 days~~
 - Add ability to reply to push notifications with actions (yes, no)
 - Add polish - 2 days
 
