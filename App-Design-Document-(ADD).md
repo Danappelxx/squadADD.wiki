@@ -112,7 +112,7 @@ Screens: Describe each screen in your app and how you get from one to the other.
 #### Week 4
 - ~~Finish ability to send mass-message (solving chicken and the egg problem) - 1 day~~
 - ~~Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) - 2 days~~
-- Add ability to reply to push notifications with actions (yes, no)
+- ~~Add ability to reply to push notifications with actions (yes, no)~~
 - Add polish - 2 days
 
 #### Week 5
