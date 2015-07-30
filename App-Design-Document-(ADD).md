@@ -113,7 +113,8 @@ Screens: Describe each screen in your app and how you get from one to the other.
 - ~~Finish ability to send mass-message (solving chicken and the egg problem) - 1 day~~
 - ~~Add ability to reply to said mass message with '/yes' or '/no' (and get registered as red or green light) - 2 days~~
 - ~~Add ability to reply to push notifications with actions (yes, no)~~
-- Add polish - 2 days
+- Create background job that activates every 5 minutes, checking if group user relationships should switch back to false (if they are green to begin with).
+- Add option to change 'status switch countdown' in group.
 
 #### Week 5
 **Done**
